@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarojini Group Of Institutions — Official A4 Brochure</title>
+  <meta name="description" content="Sarojini Group of Institutions, Bengaluru (Est. 2004) — Official A4 Prospectus covering Nursing, Pharmacy, Paramedical, Engineering, Management, Pre-University College, Hostel, Canteen, and Placements." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261230c" />
+</head>
+<body>
+
+  <!-- Floating Website Navigation & Print Toolbar (Hidden on Print) -->
+  <header class="site-toolbar no-print" aria-label="Brochure Controls">
+    <div class="toolbar-top-row">
+      <div class="toolbar-inner">
+        <div class="toolbar-brand">
+          <img src="assets/logo-emblem.png" alt="Sarojini Logo" class="toolbar-logo" />
+          <div class="toolbar-brand-text">
+            <strong>SAROJINI</strong>
+            <span>Group Of Institutions · Est. 2004</span>
+          </div>
+        </div>
+
+        <div class="toolbar-controls-group">
+          <!-- Segmented View Mode Switcher -->
+          <div class="view-switcher" role="group" aria-label="Brochure View Mode">
+            <button type="button" class="view-btn" data-view-mode="single" id="btnViewSingle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="6" y="3" width="12" height="18" rx="1.5" />
+              </svg>
+              <span>1 Page</span>
+            </button>
+            <button type="button" class="view-btn is-active" data-view-mode="book" id="btnViewBook" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 1 2 17.5v-12z" />
+                <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 0 2.5-2.5v-12z" />
+              </svg>
+              <span>Book View</span>
+            </button>
+            <button type="button" class="view-btn" data-view-mode="grid" id="btnViewGrid">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+              </svg>
+              <span>Spread Grid</span>
+            </button>
+          </div>
+
+          <button type="button" class="btn-open-book-view" id="btnOpenBookView" aria-label="Open interactive full Book View reader">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M2 5.5A2.5 2.5 0 0 1 4.5 3H12v17H4.5A2.5 2.5 0 0 1 2 17.5v-12z" />
+              <path d="M22 5.5A2.5 2.5 0 0 0 19.5 3H12v17h7.5a2.5 2.5 0 0 0 2.5-2.5v-12z" />
+              <path d="M12 3v17" />
+            </svg>
+            <span>Open Book View</span>
+          </button>
+
+          <a href="Sarojini-Brochure-A4.pdf" download="Sarojini-Group-Of-Institutions-Brochure-A4.pdf" class="btn-download-pdf" id="downloadPdfBtn">
+            Download A4 PDF
+          </a>
+
+          <button type="button" class="btn-print-pdf" id="printBrochureBtn">
+            Print / Save PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toolbar-nav-row">
+      <div class="toolbar-nav-inner">
+        <nav class="toolbar-nav" aria-label="Page Quick Jump">
+          <a href="#page-1" class="nav-pill active" data-page-link="1">1 Cover</a>
+          <a href="#page-2" class="nav-pill" data-page-link="2">2 About</a>
+          <a href="#page-3" class="nav-pill" data-page-link="3">3 Contents</a>
+          <a href="#page-4" class="nav-pill" data-page-link="4">4 Nursing</a>
+          <a href="#page-5" class="nav-pill" data-page-link="5">5 Clinical</a>
+          <a href="#page-6" class="nav-pill" data-page-link="6">6 Pharmacy</a>
+          <a href="#page-7" class="nav-pill" data-page-link="7">7 Paramedical</a>
+          <a href="#page-8" class="nav-pill" data-page-link="8">8 Engineering</a>
+          <a href="#page-9" class="nav-pill" data-page-link="9">9 B.E Streams</a>
+          <a href="#page-10" class="nav-pill" data-page-link="10">10 BBA</a>
+          <a href="#page-11" class="nav-pill" data-page-link="11">11 Aviation</a>
+          <a href="#page-12" class="nav-pill" data-page-link="12">12 BCA</a>
+          <a href="#page-13" class="nav-pill" data-page-link="13">13 Tech Lab</a>
+          <a href="#page-14" class="nav-pill" data-page-link="14">14 B.Com</a>
+          <a href="#page-15" class="nav-pill" data-page-link="15">15 Tracks</a>
+          <a href="#page-16" class="nav-pill" data-page-link="16">16 MBA</a>
+          <a href="#page-17" class="nav-pill" data-page-link="17">17 Hostel</a>
+          <a href="#page-18" class="nav-pill" data-page-link="18">18 Partners</a>
+          <a href="#page-19" class="nav-pill" data-page-link="19">19 Features</a>
+          <a href="#page-20" class="nav-pill" data-page-link="20">20 Location</a>
+          <a href="#page-21" class="nav-pill" data-page-link="21">21 Contact</a>
+        </nav>
+        <span class="page-counter" id="pageCounter">Cover (1) / 21</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main A4 Document Stack -->
+  <main class="brochure-stack" id="brochureStack">
+
+    <!-- ==================== PAGE 1: COVER (Editorial Reference Layout) ==================== -->
+    <section class="a4-page page-cover" id="page-1" data-page="1" data-title="Cover">
+      <!-- Top Full-Bleed Campus Hero Photograph -->
+      <div class="p1-hero">
+        <img src="assets/sarojini-campus-hero.jpg" alt="Sarojini Group Of Institutions Modern Campus" class="p1-hero-img" />
+        <div class="p1-hero-scrim" aria-hidden="true"></div>
+
+        <!-- Top Institutional Header Bar over Hero -->
+        <div class="p1-top-overlay">
+          <div class="p1-brand-pill">
+            <img src="assets/logo-emblem.png" alt="Sarojini Group of Institutions Emblem" class="p1-pill-logo" />
+            <div class="p1-pill-text">
+              <div class="p1-pill-name">SAROJINI</div>
+              <div class="p1-pill-sub">Group Of Institutions</div>
+            </div>
+          </div>
+
+          <div class="p1-badge-21" aria-label="22+ Years in Education">
+            <svg viewBox="0 0 120 124" class="badge-21-svg" role="img" aria-label="22+ Years in Education">
+              <defs>
+                <linearGradient id="goldGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f7dc7e" />
+                  <stop offset="50%" stop-color="#d4a024" />
+                  <stop offset="100%" stop-color="#9e6f0e" />
+                </linearGradient>
+                <linearGradient id="shieldDark1" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#223f4d" />
+                  <stop offset="100%" stop-color="#142731" />
+                </linearGradient>
+              </defs>
+              <g fill="url(#goldGrad1)">
+                <path d="M35 84 C16 70, 14 42, 26 22 C23 36, 26 58, 40 76 Z" opacity="0.9" />
+                <path d="M85 84 C104 70, 106 42, 94 22 C97 36, 94 58, 80 76 Z" opacity="0.9" />
+                <ellipse cx="22" cy="48" rx="6" ry="2.6" transform="rotate(-25 22 48)" />
+                <ellipse cx="20" cy="58" rx="6" ry="2.6" transform="rotate(-10 20 58)" />
+                <ellipse cx="23" cy="68" rx="6" ry="2.6" transform="rotate(10 23 68)" />
+                <ellipse cx="30" cy="77" rx="6" ry="2.6" transform="rotate(28 30 77)" />
+                <ellipse cx="26" cy="38" rx="5.5" ry="2.3" transform="rotate(-40 26 38)" />
+                <ellipse cx="98" cy="48" rx="6" ry="2.6" transform="rotate(25 98 48)" />
+                <ellipse cx="100" cy="58" rx="6" ry="2.6" transform="rotate(10 100 58)" />
+                <ellipse cx="97" cy="68" rx="6" ry="2.6" transform="rotate(-10 97 68)" />
+                <ellipse cx="90" cy="77" rx="6" ry="2.6" transform="rotate(-28 90 77)" />
+                <ellipse cx="94" cy="38" rx="5.5" ry="2.3" transform="rotate(40 94 38)" />
+                <path d="M36 82 Q60 76 84 82 L88 92 Q60 85 32 92 Z" />
+              </g>
+              <path d="M60 12 L88 22 L88 50 C88 68 74 79 60 84 C46 79 32 68 32 50 L32 22 Z" fill="url(#shieldDark1)" stroke="url(#goldGrad1)" stroke-width="3.2" />
+              <text x="60" y="55" text-anchor="middle" fill="url(#goldGrad1)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-style="italic" font-size="23">22+</text>
+              <text x="60" y="106" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="12" letter-spacing="0.8">YEARS</text>
+              <text x="60" y="118" text-anchor="middle" fill="rgba(255,255,255,0.94)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="8.6" letter-spacing="0.3">IN EDUCATION</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Left White Editorial Title & Contact Block -->
+      <div class="p1-left-column">
+        <h1 class="p1-editorial-title">
+          Empowering<br />
+          Minds,<br />
+          Shaping<br />
+          Futures
+        </h1>
+        <p class="p1-editorial-sub">
+          Sarojini Group Of Institutions —<br />
+          Excellence in Healthcare, Engineering<br />
+          &amp; Higher Learning
+        </p>
+
+        <div class="p1-left-contacts">
+          <a href="tel:+918748970735">+91 8748970735</a>
+          <a href="https://www.sarojinicollege.edu.in" target="_blank" rel="noopener">www.sarojinicollege.edu.in</a>
+          <a href="mailto:admissions@sarojinicollege.edu.in">admissions@sarojinicollege.edu.in</a>
+        </div>
+      </div>
+
+      <!-- Overlapping Deep Crimson Callout Card (Right) with Left Pointer -->
+      <aside class="p1-crimson-callout" aria-label="Institution Overview">
+        <span class="p1-callout-pointer" aria-hidden="true"></span>
+        <p>
+          Founded in 2004 in Bengaluru, the Sarojini Group of Institutions is a premier educational organization dedicated to healthcare, technology, and professional excellence. For over 21 years, we have nurtured students across undergraduate, postgraduate, diploma, and pre-university programs.
+        </p>
+        <p>
+          Recognized by the Government of Karnataka and affiliated with Rajiv Gandhi University of Health Sciences (RGUHS) and Bangalore University, our institutions hold approvals from INC, KNC, AICTE, PCI New Delhi, NCTE, and the Paramedical Board, Bangalore.
+        </p>
+        <p>
+          Across Nursing, Pharmacy, Paramedical Sciences, Engineering, Management, and PUC, our campus delivers well-equipped laboratories, senior faculty mentorship, secure hostels, hygienic dining, and strong hospital and corporate placement partnerships.
+        </p>
+        <div class="p1-callout-address">
+          <strong>Campus:</strong> No. 10, Byrathi Extension, Hennur Bagalur Main Road, Post, Kothanur, Bengaluru, Karnataka - 560077
+        </div>
+      </aside>
+
+      <!-- Subtle Centered Bottom Page Number -->
+      <div class="p1-page-num">1</div>
+    </section>
+
+    <!-- ==================== PAGE 2: ABOUT US / WELCOME (Left Spread Half) ==================== -->
+    <section class="a4-page page-about-spread" id="page-2" data-page="2" data-title="About Us">
+      <div class="spread-hero-left">
+        <img src="assets/spread-p2-hero.jpg" alt="Sarojini Graduating Class" class="spread-hero-img" />
+        <div class="spread-run-head left">
+          <div class="run-head-bar">
+            <span>SAROJINI GROUP OF INSTITUTIONS</span>
+            <span>BENGALURU · KARNATAKA</span>
+          </div>
+          <div class="run-head-accent">02</div>
+        </div>
+      </div>
+
+      <div class="p2-editorial-body">
+        <div class="p2-title-row">
+          <h2 class="p2-welcome-title">
+            Welcome to<br />
+            Sarojini Group<br />
+            Of Institutions
+          </h2>
+          <div class="p2-year-motif">
+            <span class="slashes">///</span> <strong>2004</strong>
+            <small>21+ Years in Education</small>
+          </div>
+        </div>
+
+        <div class="p2-columns">
+          <div class="p2-col">
+            <p class="p2-lead">
+              The Sarojini Group of Institutions, based in Bangalore, is a leading educational organization focusing on healthcare and professional development.
+            </p>
+            <p>
+              Known for its excellence in education since 2004, the group offers a comprehensive range of programs in nursing, pharmacy, paramedical sciences, engineering, management, and pre-university education, catering to undergraduate, postgraduate, and diploma levels.
+            </p>
+            <p>
+              With modern laboratories, AC classrooms, senior faculty mentorship, and dedicated hostel and dining facilities, students receive practical training tailored for clinical and corporate success.
+            </p>
+          </div>
+
+          <div class="p2-col">
+            <p class="p2-lead">
+              Recognized by the Government of Karnataka and backed by premier national and state regulatory councils.
+            </p>
+            <p>
+              The institution is affiliated with Rajiv Gandhi University of Health Sciences (RGUHS) and Bangalore University, and approved by the Karnataka Nursing Council (KNC), Indian Nursing Council (INC), AICTE, PCI New Delhi, NCTE, and the Paramedical Board, Bangalore.
+            </p>
+          </div>
+        </div>
+
+        <div class="p2-accred-showcase" aria-label="Recognitions, Affiliations and Approvals">
+          <div class="p2-accred-heading">Recognized, Affiliated &amp; Approved By</div>
+          <div class="p2-accred-logos">
+            <div class="p2-logo-item">
+              <img src="assets/accred-rguhs.png" alt="RGUHS — Rajiv Gandhi University of Health Sciences" />
+              <span>RGUHS</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-karnataka.png" alt="Government of Karnataka" />
+              <span>Govt. of Karnataka</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-inc.png" alt="INC — Indian Nursing Council" />
+              <span>INC</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-knc.png" alt="KNC — Karnataka State Nursing Council" />
+              <span>KNC</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-ksdneb.png" alt="KSDNEB — Nursing Examination Board" />
+              <span>KSDNEB</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-aicte.png" alt="AICTE — All India Council for Technical Education" />
+              <span>AICTE</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-pci.png" alt="PCI New Delhi — Pharmacy Council of India" />
+              <span>PCI New Delhi</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-vtu.png" alt="VTU — Visvesvaraya Technological University" />
+              <span>VTU Belagavi</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-bu.png" alt="Bangalore University" />
+              <span>Bangalore Univ.</span>
+            </div>
+            <div class="p2-logo-item">
+              <img src="assets/accred-paramedical.png" alt="Paramedical Board, Bangalore" />
+              <span>Paramedical Board</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-foot-tag">
+        <span>Sarojini Group Of Institutions · Introduction</span>
+        <span>02</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 3: TABLE OF CONTENTS (Right Spread Half) ==================== -->
+    <section class="a4-page page-toc-spread" id="page-3" data-page="3" data-title="Table of Contents">
+      <div class="p3-top-stage">
+        <div class="spread-hero-right">
+          <img src="assets/spread-p3-hero.jpg" alt="" class="spread-hero-img" />
+        </div>
+
+        <div class="spread-run-head right">
+          <div class="run-head-accent">PROSPECTUS</div>
+          <div class="run-head-bar light">
+            <span>ACADEMIC BROCHURE · 2026</span>
+            <span>03</span>
+          </div>
+        </div>
+
+        <div class="p3-heading-box">
+          <h2 class="p3-toc-title">
+            Table of<br />
+            Contents
+          </h2>
+        </div>
+      </div>
+
+      <div class="p3-toc-body">
+        <ol class="p3-toc-list">
+          <li>
+            <a href="#page-1" data-page-link="1">
+              <span class="toc-num">01</span>
+              <span class="toc-label">Cover &amp; Institution Overview</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-2" data-page-link="2">
+              <span class="toc-num">02</span>
+              <span class="toc-label">About Us &amp; Recognitions</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-3" data-page-link="3">
+              <span class="toc-num">03</span>
+              <span class="toc-label">Table of Contents</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-4" data-page-link="4">
+              <span class="toc-num">04</span>
+              <span class="toc-label">School of Nursing (GNM, B.Sc, PB B.Sc, MSc)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-5" data-page-link="5">
+              <span class="toc-num">05</span>
+              <span class="toc-label">School of Nursing — Clinical Training &amp; Labs</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-6" data-page-link="6">
+              <span class="toc-num">06</span>
+              <span class="toc-label">College of Pharmacy (B.Pharm, D.Pharm, Lateral Entry)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-7" data-page-link="7">
+              <span class="toc-num">07</span>
+              <span class="toc-label">Paramedical Sciences (DMLT, DMIT, DDT, DOT &amp; AT, DHI)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-8" data-page-link="8">
+              <span class="toc-num">08</span>
+              <span class="toc-label">Engineering Courses (CSE, AI&amp;ML)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-9" data-page-link="9">
+              <span class="toc-num">09</span>
+              <span class="toc-label">Engineering Specializations (AI&amp;DS, ECE, ISE, VLSI)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-10" data-page-link="10">
+              <span class="toc-num">10</span>
+              <span class="toc-label">School of Management — BBA Overview</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-11" data-page-link="11">
+              <span class="toc-num">11</span>
+              <span class="toc-label">BBA Add-Ons — Logistics &amp; Aviation</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-12" data-page-link="12">
+              <span class="toc-num">12</span>
+              <span class="toc-label">Computer Applications — BCA Overview</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-13" data-page-link="13">
+              <span class="toc-num">13</span>
+              <span class="toc-label">BCA — Tech Labs &amp; Industry Add-Ons</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-14" data-page-link="14">
+              <span class="toc-num">14</span>
+              <span class="toc-label">Commerce — B.Com Core, LSM, ACCA &amp; CMA</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-15" data-page-link="15">
+              <span class="toc-num">15</span>
+              <span class="toc-label">B.Com Add-Ons — Digital Marketing, Tech &amp; E-Commerce</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-16" data-page-link="16">
+              <span class="toc-num">16</span>
+              <span class="toc-label">Management (MBA &amp; MHA Programs)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-17" data-page-link="17">
+              <span class="toc-num">17</span>
+              <span class="toc-label">Hostel &amp; Canteen Facilities</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-18" data-page-link="18">
+              <span class="toc-num">18</span>
+              <span class="toc-label">Placement Partners — Healthcare &amp; Corporate Recruiters</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-19" data-page-link="19">
+              <span class="toc-num">19</span>
+              <span class="toc-label">Special Features, Approvals &amp; Accreditations</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-20" data-page-link="20">
+              <span class="toc-num">20</span>
+              <span class="toc-label">Campus Location &amp; Route Map</span>
+            </a>
+          </li>
+          <li>
+            <a href="#page-21" data-page-link="21">
+              <span class="toc-num">21</span>
+              <span class="toc-label">Admissions &amp; Campus Contact</span>
+            </a>
+          </li>
+        </ol>
+
+        <aside class="p3-sidebar-note">
+          <p class="p3-side-lead">
+            Explore multidisciplinary pathways designed for real-world clinical, engineering, and business leadership.
+          </p>
+          <p>
+            Every program combines structured classroom foundations with hands-on hospital postings, industry-ready laboratories, and dedicated placement preparation.
+          </p>
+          <p>
+            From Pre-University Science with integrated NEET, JEE, and K-CET coaching to postgraduate Nursing and Pharmacy degrees, Sarojini provides continuous mentorship in a safe, vibrant Bengaluru campus.
+          </p>
+        </aside>
+      </div>
+
+      <div class="page-foot-tag">
+        <span>Sarojini Group Of Institutions · Directory</span>
+        <span>03</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 4: SCHOOL OF NURSING (Spread Left) ==================== -->
+    <section class="a4-page page-nursing-left" id="page-4" data-page="4" data-title="Nursing">
+      <div class="n4-white-zone">
+        <!-- Narrow Left Intro Column -->
+        <div class="n4-intro-col">
+          <div class="n4-crimson-rule" aria-hidden="true"></div>
+          <h2 class="n4-main-title">
+            School<br />
+            of<br />
+            Nursing.
+          </h2>
+          <p class="n4-intro-copy">
+            A nursing course provides essential skills and knowledge for patient care, combining theory and hands-on clinical practice to prepare students for a rewarding healthcare career.
+          </p>
+
+          <div class="n4-accred-pills" aria-label="Nursing Affiliations and Approvals">
+            <div class="ph6-brand-tag">
+              <img src="assets/accred-rguhs.png" alt="RGUHS Affiliated" />
+              <span>Est. 2004 · RGUHS</span>
+            </div>
+            <div class="ph6-brand-tag">
+              <img src="assets/accred-inc.png" alt="Indian Nursing Council" />
+              <span>INC · New Delhi</span>
+            </div>
+            <div class="ph6-brand-tag">
+              <img src="assets/accred-knc.png" alt="Karnataka State Nursing Council" />
+              <span>KNC · Bengaluru</span>
+            </div>
+            <div class="ph6-brand-tag">
+              <img src="assets/accred-ksdneb.png" alt="KSDNEB Board" />
+              <span>KSDNEB · GNM Board</span>
+            </div>
+          </div>
+
+          <div class="n4-brand-mini">
+            <img src="assets/logo-emblem.png" alt="Sarojini Logo" />
+            <div>
+              <strong>SAROJINI</strong>
+              <span>Est. 2004 · RGUHS &amp; INC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stacked Nursing Programs Column (GNM, B.Sc, PB B.Sc, MSc Nursing) -->
+        <div class="n4-programs-col">
+          <article class="n4-prog-item">
+            <h3>GNM</h3>
+            <p class="n4-meta"><span>Duration:</span> 3 years · <span>Eligibility:</span> +2 / PUC</p>
+            <p class="n4-desc">
+              The General Nursing and Midwifery (GNM) program prepares nurses to work as vital members of healthcare teams, applying knowledge from biological and behavioral sciences in patient care.
+            </p>
+          </article>
+
+          <article class="n4-prog-item">
+            <h3>B.Sc Nursing</h3>
+            <p class="n4-meta"><span>Duration:</span> 4 years · <span>Eligibility:</span> +2 / PUC with PCB &amp; 45% pass</p>
+            <p class="n4-desc">
+              Start your career in healthcare with a Nursing degree. This program trains students to become skilled entry-level nurses, ready to work alongside doctors, medical professionals, and pharmacists. Graduates can become registered nurses and play a vital role in the healthcare system.
+            </p>
+          </article>
+
+          <article class="n4-prog-item">
+            <h3>PB B.Sc Nursing</h3>
+            <p class="n4-meta"><span>Duration:</span> 2 years · <span>Eligibility:</span> GNM pass</p>
+            <p class="n4-desc">
+              The Post Basic Degree in Nursing builds on diploma-level skills, enhancing competencies in nursing and midwifery. It prepares graduates to take on professional roles, providing promotive, preventive, curative, and rehabilitative healthcare services.
+            </p>
+          </article>
+
+          <article class="n4-prog-item">
+            <h3>MSc Nursing</h3>
+            <p class="n4-meta"><span>Duration:</span> 2 years · <span>Eligibility:</span> B.Sc. Nursing Pass / P.B.B.Sc Nursing Pass</p>
+            <p class="n4-desc">
+              The MSc Nursing programme advances graduate-level knowledge, focusing on specialized nursing practice, education, administration, and research skills to enhance evidence-based care and improve nursing quality.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Right Crimson Photo Bleed Strip Connecting Seamlessly to Page 5 -->
+      <div class="n4-crimson-strip">
+        <img src="assets/nursing-p4-strip.jpg" alt="" />
+      </div>
+
+      <div class="n4-foot-num">04</div>
+    </section>
+
+    <!-- ==================== PAGE 5: SCHOOL OF NURSING (Spread Right) ==================== -->
+    <section class="a4-page page-nursing-right" id="page-5" data-page="5" data-title="Nursing Clinical">
+      <img src="assets/nursing-p5-hero.jpg" alt="Sarojini Clinical Nurse in Operating Theatre" class="n5-full-bg" />
+
+      <div class="n5-top-headline">
+        <div class="n5-white-rule" aria-hidden="true"></div>
+        <h2>
+          Compassionate<br />
+          care &amp; clinical<br />
+          excellence.
+        </h2>
+      </div>
+
+      <div class="n5-bottom-pillars">
+        <article class="n5-pillar">
+          <div class="n5-num">01</div>
+          <h3>Simulation &amp; Skills Labs</h3>
+          <p class="n5-elig">Modern Nursing Foundations</p>
+          <p>
+            Well-equipped nursing arts, anatomy, and maternity simulation laboratories for structured preclinical practice before hospital ward duty.
+          </p>
+        </article>
+
+        <article class="n5-pillar">
+          <div class="n5-num">02</div>
+          <h3>Clinical Hospital Training</h3>
+          <p class="n5-elig">Hands-on Ward Rotations</p>
+          <p>
+            Guided bedside training across leading partner hospitals including Manipal, Apollo, Cytecare, Sparsh, Regal, and TriLife Hospitals.
+          </p>
+        </article>
+
+        <article class="n5-pillar">
+          <div class="n5-num">03</div>
+          <h3>INC &amp; KNC Approved</h3>
+          <p class="n5-elig">Affiliated to RGUHS, Bengaluru</p>
+          <p>
+            Recognized by the Government of Karnataka and approved by the Karnataka Nursing Council and Indian Nursing Council for global careers.
+          </p>
+        </article>
+      </div>
+
+      <div class="n5-foot-num">05</div>
+    </section>
+
+    <!-- ==================== PAGE 6: COLLEGE OF PHARMACY (Vertical Crimson Bar + 3 Circles) ==================== -->
+    <section class="a4-page page-pharmacy-v2" id="page-6" data-page="6" data-title="Pharmacy">
+      <header class="ph6-header">
+        <div class="ph6-head-top">
+          <h2 class="ph6-display-title">COLLEGE OF PHARMACY</h2>
+          <div class="ph6-brand-tag">
+            <img src="assets/logo-emblem.png" alt="Sarojini Logo" />
+            <span>Est. 2004 · PCI &amp; RGUHS</span>
+          </div>
+        </div>
+        <p class="ph6-intro">
+          Pharmacy is a healthcare profession dedicated to the preparation, dispensing, and proper utilization of medications. Pharmacists play a crucial role in patient care by ensuring the safe and effective use of drugs, providing medication counseling, and collaborating with other healthcare professionals to optimize treatment outcomes.
+        </p>
+      </header>
+
+      <!-- Main Body: Vertical Red Pillar + 3 Circular Photos + 3 Program Rows -->
+      <div class="ph6-body-stage">
+        <div class="ph6-red-pillar" aria-hidden="true"></div>
+
+        <!-- Row 1: B.Pharm -->
+        <article class="ph6-row">
+          <div class="ph6-circle-cell">
+            <div class="ph6-logo-only">
+              <img src="assets/pharma-caduceus-logo.png" alt="College of Pharmacy Caduceus Emblem" />
+            </div>
+          </div>
+          <div class="ph6-text-cell">
+            <h3>B.Pharm</h3>
+            <p class="ph6-meta"><span>Duration:</span> 4 years &nbsp;·&nbsp; <span>Eligibility:</span> Pass 10+2 or equivalent with PCB or PCM with 45%</p>
+            <p class="ph6-desc">
+              The degree is a fundamental requirement for registering as a pharmacist in many countries. It focuses on understanding the properties and effects of medications while developing the necessary skills to advise patients on their proper use. Pharmacists play a vital role in enhancing health and can make a significant difference in saving lives.
+            </p>
+          </div>
+        </article>
+
+        <!-- Row 2: D.Pharm -->
+        <article class="ph6-row">
+          <div class="ph6-circle-cell">
+            <div class="ph6-logo-only">
+              <img src="assets/pharma-cross-white.png" alt="Diploma in Pharmacy Medical Cross Emblem" />
+            </div>
+          </div>
+          <div class="ph6-text-cell">
+            <h3>D.Pharm</h3>
+            <p class="ph6-meta"><span>Duration:</span> 2 years &nbsp;·&nbsp; <span>Eligibility:</span> Pass 10+2 with 40% and above with PCB or PCM</p>
+            <p class="ph6-desc">
+              The D. Pharmacy program is aimed at training candidates to assist licensed pharmacists in various healthcare settings, including hospitals, community pharmacies, and other related fields, by providing them with the essential skills and expertise needed for professional pharmaceutical practice.
+            </p>
+          </div>
+        </article>
+
+        <!-- Row 3: B.Pharm (Lateral Entry) -->
+        <article class="ph6-row is-last">
+          <div class="ph6-circle-cell">
+            <div class="ph6-logo-only">
+              <img src="assets/pharma-hygieia-white.png" alt="B.Pharm Lateral Entry Bowl of Hygieia Emblem" />
+            </div>
+          </div>
+          <div class="ph6-text-cell">
+            <h3>B.Pharm (Lateral Entry)</h3>
+            <p class="ph6-meta"><span>Duration:</span> 3 years &nbsp;·&nbsp; <span>Eligibility:</span> Pass in D.Pharm from PCI recognized institutions</p>
+            <p class="ph6-desc">
+              B.Pharm (Lateral Entry) allows diploma holders in pharmacy to directly join the second year of the Bachelor of Pharmacy course, advancing their knowledge and skills for careers in healthcare, research, and the pharmaceutical industry.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="page-foot-tag">
+        <span>College of Pharmacy · Approved by PCI New Delhi &amp; AICTE</span>
+        <span>06</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 7: PARAMEDICAL SCIENCES (Editorial Card-Over-Photo Layout) ==================== -->
+    <section class="a4-page page-paramedical-v3" id="page-7" data-page="7" data-title="Paramedical">
+      <header class="pm7-top-head">
+        <div class="pm7-kicker-row">
+          <span class="pm7-kicker">Institute of Paramedical Sciences · 07</span>
+          <div class="ph6-brand-tag">
+            <img src="assets/accred-paramedical.png" alt="Paramedical Board Emblem" />
+            <span>Est. 2004 · Paramedical Board</span>
+          </div>
+        </div>
+        <h2 class="pm7-serif-title">Paramedical Sciences</h2>
+      </header>
+
+      <div class="pm7-editorial-split">
+        <!-- Left Overlapping Numbered Card -->
+        <div class="pm7-offer-card">
+          <article class="pm7-offer-row">
+            <span class="pm7-offer-num">01</span>
+            <div class="pm7-offer-copy">
+              <h3>DMLT</h3>
+              <p>
+                DMLT (Diploma in Medical Laboratory Technology) is a paramedical course that equips students to become medical lab technicians. It trains candidates to assist doctors and surgeons by performing crucial diagnostic tests and analyses, making them an integral part of the healthcare system.
+              </p>
+            </div>
+          </article>
+
+          <article class="pm7-offer-row">
+            <span class="pm7-offer-num">02</span>
+            <div class="pm7-offer-copy">
+              <h3>DMIT</h3>
+              <p>
+                The Diploma in Medical Imaging Technology is a 2-year program that teaches students to operate radiology equipment and perform diagnostic imaging procedures like X-rays, CT scans, and MRIs. Graduates can work as radiology technicians in both private and government hospitals.
+              </p>
+            </div>
+          </article>
+
+          <article class="pm7-offer-row">
+            <span class="pm7-offer-num">03</span>
+            <div class="pm7-offer-copy">
+              <h3>DDT</h3>
+              <p>
+                The Diploma in Dialysis Technician is a two-year program that trains students to perform essential dialysis procedures, such as renal and hemodialysis, in hospitals and dialysis centers. Graduates can work as dialysis technicians in hospitals, nursing homes, and specialized centers.
+              </p>
+            </div>
+          </article>
+
+          <article class="pm7-offer-row">
+            <span class="pm7-offer-num">04</span>
+            <div class="pm7-offer-copy">
+              <h3>DOT &amp; AT</h3>
+              <p>
+                Anaesthesia Technology specialists assist in anaesthesia management and monitoring, with expertise in techniques and equipment. They are essential in patient care, including intensive care and pain management. Courses in Anaesthesia Technology offer career opportunities in this field.
+              </p>
+            </div>
+          </article>
+
+          <article class="pm7-offer-row is-last">
+            <span class="pm7-offer-num">05</span>
+            <div class="pm7-offer-copy">
+              <h3>DHI</h3>
+              <p>
+                The Diploma in Health Inspector trains students for careers in public health and sanitation, requiring knowledge of biology, medical practices, and a commitment to improving hygiene.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Right Editorial Overview Column -->
+        <aside class="pm7-right-prose">
+          <p class="pm7-prose-lead">
+            Paramedical courses train individuals to support medical professionals in delivering healthcare services.
+          </p>
+          <p>
+            These programs cover a wide range of specialties, including nursing, medical laboratory technology, radiology, physiotherapy, and emergency care.
+          </p>
+          <p>
+            Paramedics and other allied health professionals play a crucial role in diagnosing, treating, and caring for patients, often working on the frontlines of healthcare delivery in hospitals, clinics, and emergency settings.
+          </p>
+
+          <div class="pm7-right-meta">
+            <div><strong>Duration:</strong> (Arts &amp; Commerce) 3 Years, H.S. (Science) 2 Years</div>
+            <div><strong>Eligibility:</strong> 10th Pass &amp; H.S. in any stream</div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Bottom Transparent B&amp;W Cutout Photograph -->
+      <div class="pm7-bottom-photo">
+        <img src="assets/spread-p7-paramedical.png" alt="Paramedical and Allied Health Clinicians in Diagnostic Lab" />
+      </div>
+
+      <div class="pm7-foot-tag">
+        <span>Institute of Paramedical Sciences</span>
+        <span>07</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 8: ENGINEERING SPREAD LEFT (Cols 1–3 of 6-Col Matrix) ==================== -->
+    <section class="a4-page page-engineering-matrix-left" id="page-8" data-page="8" data-title="Engineering">
+      <div class="eng4-head-left">
+        <h2>Engineering Courses</h2>
+        <span class="eng4-sub-kicker">4-Year B.E / B.Tech Programs · Sarojini Institute of Engineering</span>
+      </div>
+
+      <!-- 3 Left Columns of 6-Column Seamless Matrix -->
+      <div class="eng4-grid eng4-grid-left">
+        <!-- Column 1: CSE -->
+        <article class="eng4-col">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-crimson">
+              <img src="assets/eng-cse-code-logo.png" alt="CSE Code Emblem" />
+            </span>
+            <h3>BE Computer Science &amp; Engineering (CSE)</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Focuses on core algorithms, software engineering, operating systems, cloud architecture, and full-stack development to build scalable digital systems.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-crimson">
+            <li>Algorithms, OS &amp; system architecture</li>
+            <li>Full-stack web &amp; cloud computing</li>
+            <li>Enterprise software development</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>Software Architect · Cloud Engineer · Systems Lead</span>
+          </div>
+        </article>
+
+        <!-- Column 2: AI&ML -->
+        <article class="eng4-col">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-navy">
+              <img src="assets/eng-aiml-robot-logo.png" alt="AI and Machine Learning Robot Emblem" />
+            </span>
+            <h3>BE CSE – AI &amp; Machine Learning (AI&amp;ML)</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Trains students in artificial intelligence, deep learning, neural architectures, and predictive automation for intelligent software applications.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-navy">
+            <li>Deep learning &amp; neural networks</li>
+            <li>Computer vision &amp; NLP pipelines</li>
+            <li>Intelligent model deployment</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>ML Engineer · AI Specialist · Automation Lead</span>
+          </div>
+        </article>
+
+        <!-- Column 3: AI&DS -->
+        <article class="eng4-col is-spine-edge">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-crimson" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16M6 16v-5M11 16V8M16 16v-3M20 6l-5 4-4-2-5 4" />
+                <circle cx="20" cy="6" r="1.3" />
+              </svg>
+            </span>
+            <h3>BE CSE – AI &amp; Data Science (AI&amp;DS)</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Blends machine learning with statistical modeling, big-data engineering, and visual analytics to extract insights and drive intelligent enterprise decisions.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-crimson">
+            <li>Statistical modeling &amp; Python analytics</li>
+            <li>Big-data pipelines &amp; warehousing</li>
+            <li>Business intelligence dashboards</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>Data Scientist · BI Architect · Analytics Engineer</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="eng4-elig-bar">
+        <span><strong>College of Engineering · Est. 2004</strong></span>
+        <span><strong>Duration:</strong> 4 Years (8 Semesters) &nbsp;·&nbsp; <strong>Eligibility:</strong> 10+2 / PUC (PCM)</span>
+      </div>
+
+      <!-- Bottom Reference Band: B&W Developer Photo + Deep Indigo-Blue Stat Block -->
+      <div class="eng4-dev-photo">
+        <img src="assets/eng-band-bw-dev.jpg" alt="Engineering Students in Smart Lecture Hall" />
+      </div>
+      <div class="eng4-blue-left">
+        <div class="eng4-blue-stat">
+          <img src="assets/eng-4plus-logo-white.png" alt="4+ Years Engineering Emblem" class="eng4-4plus-logo" />
+          <div class="eng4-big-stat">Years</div>
+        </div>
+        <p class="eng4-blue-copy">
+          Industry-aligned 8-semester engineering curriculum blending core computing foundations, artificial intelligence labs, embedded IoT hardware, and VLSI chip design with mentorship.
+        </p>
+      </div>
+
+      <div class="eng4-foot eng4-foot-left">
+        <span>08</span>
+        <span class="eng4-sep">|</span>
+        <span>College of Engineering</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 9: ENGINEERING SPREAD RIGHT (Cols 4–6 of 6-Col Matrix) ==================== -->
+    <section class="a4-page page-engineering-matrix-right" id="page-9" data-page="9" data-title="Engineering Streams">
+      <div class="eng4-head-right">
+        <div class="ph6-brand-tag">
+          <img src="assets/accred-aicte.png" alt="AICTE Approved" />
+          <span>Est. 2004 · AICTE Approved</span>
+        </div>
+      </div>
+
+      <!-- 3 Right Columns Continuing Seamlessly from Page 8 -->
+      <div class="eng4-grid eng4-grid-right">
+        <!-- Column 4: ECE -->
+        <article class="eng4-col">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 12v8M8 20h8M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />
+                <path d="M7.5 6.5a6.5 6.5 0 0 1 9 0M4.8 4a10.5 10.5 0 0 1 14.4 0" />
+              </svg>
+            </span>
+            <h3>BE Electronics &amp; Communication Engineering (ECE)</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Covers analog and digital circuits, embedded microcontrollers, wireless networks, IoT hardware, and signal processing for modern communications and automation.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-navy">
+            <li>Embedded microcontrollers &amp; IoT</li>
+            <li>Wireless 5G &amp; optical networks</li>
+            <li>Digital signal processing (DSP)</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>Embedded Systems · Telecom · Robotics Engineer</span>
+          </div>
+        </article>
+
+        <!-- Column 5: ISE -->
+        <article class="eng4-col">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-crimson" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3z" />
+                <path d="M9.5 12.2 11.2 14l3.5-3.8" />
+              </svg>
+            </span>
+            <h3>BE Information Science &amp; Engineering (ISE)</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Emphasizes enterprise software systems, database architectures, cybersecurity, distributed networks, and cloud operations for high-impact global IT careers.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-crimson">
+            <li>Enterprise databases &amp; DevOps</li>
+            <li>Network security &amp; cryptography</li>
+            <li>Distributed cloud systems</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>Security Analyst · DevOps Engineer · DB Lead</span>
+          </div>
+        </article>
+
+        <!-- Column 6: VLSI -->
+        <article class="eng4-col is-last-col">
+          <div class="eng4-col-top">
+            <span class="eng4-icon is-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="7" y="7" width="10" height="10" rx="1.5" />
+                <rect x="10" y="10" width="4" height="4" />
+                <path d="M9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4" />
+              </svg>
+            </span>
+            <h3>BE / B.Tech VLSI Design &amp; Technology</h3>
+          </div>
+          <div class="eng4-col-desc">
+            <p>
+              Specializes in CMOS integrated circuits, RTL design and verification, FPGA prototyping, and semiconductor chip fabrication for the rapidly growing global chip sector.
+            </p>
+          </div>
+          <ul class="eng4-bullets is-navy">
+            <li>CMOS IC layout &amp; chip architecture</li>
+            <li>RTL verification &amp; FPGA prototyping</li>
+            <li>Semiconductor fab &amp; testing</li>
+          </ul>
+          <div class="eng4-col-meta">
+            <strong>Career Tracks</strong>
+            <span>ASIC Engineer · RTL Designer · Silicon Architect</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Bottom Right Reference Section: Tall B&W Team Photo + Translucent Indigo-Blue Band -->
+      <div class="eng4-team-photo">
+        <img src="assets/eng-band-bw-team.jpg" alt="Sarojini Engineering Graduates Tossing Caps" />
+      </div>
+      <div class="eng4-blue-right">
+        <div class="eng4-blue-logo-only">
+          <img src="assets/eng-labs-emblem-white.png" alt="Engineering Labs and Placement Emblem" />
+        </div>
+        <div class="eng4-blue-right-copy">
+          <h3>Dedicated Labs &amp; Placement Cell</h3>
+          <p>
+            Hands-on training in AI computing suites, embedded IoT stations, and VLSI EDA design labs—backed by strong corporate recruitment across Microsoft, Intel, IBM, Infosys, and Dell.
+          </p>
+        </div>
+      </div>
+
+      <div class="eng4-foot eng4-foot-right">
+        <span>Sarojini Institute of Engineering</span>
+        <span class="eng4-sep">|</span>
+        <span>09</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 10: BBA PROGRAM (Clean Editorial White + Diagonal Crimson Photo Accent + MANAGEMENT Masthead) ==================== -->
+    <section class="a4-page page-bba-left p10-proc-page" id="page-10" data-page="10" data-title="BBA">
+      <!-- Fixed & Compacted MADE TOMMY MANAGEMENT Outline Masthead -->
+      <div class="bba-mgmt-outline p10-proc-mgmt" aria-hidden="true">MANAGEMENT</div>
+
+      <div class="p10-proc-sheet">
+        <div class="p10-proc-head">
+          <h2 class="p10-proc-title">BBA PROGRAM</h2>
+        </div>
+
+        <!-- Monochrome Jetliner & Contrails Photo with Overlapping Diagonal Crimson Parallelogram -->
+        <div class="p10-proc-media">
+          <img src="assets/bba-jetliner-contrails-bw.jpg" alt="Commercial Jetliner and Dual Contrails in Monochrome Sky" />
+          <div class="p10-proc-slant" aria-hidden="true"></div>
+        </div>
+
+        <blockquote class="p10-proc-quote">
+          &ldquo;Industry Mastery, Analytical Thinking &amp; Global Corporate Readiness At The Core Of Every Semester.&rdquo;
+        </blockquote>
+
+        <div class="p10-proc-cols">
+          <p>
+            The Bachelor of Business Administration (BBA) at Sarojini Group of Institutions is a 3-year undergraduate degree building sharp foundations in corporate management, aviation operations, digital marketing, analytics, and logistics.
+          </p>
+          <p>
+            Eligible for candidates who have passed +2 / PUC in any stream, the curriculum pairs classroom case studies in finance, marketing, and human resources with senior executive mentorship and real-world client presentation confidence.
+          </p>
+        </div>
+
+        <div class="p10-proc-icon-pair">
+          <article class="p10-proc-ibox">
+            <div class="p10-proc-ibox-top">
+              <div class="p10-proc-sq p10-proc-sq--red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z" />
+                </svg>
+              </div>
+              <div class="p10-proc-line"></div>
+            </div>
+            <h3>01 &middot; BBA + AVIATION MANAGEMENT</h3>
+            <p>
+              Covers airport terminal operations, airline administration, ground handling protocols, cargo dispatch, and passenger service excellence.
+            </p>
+          </article>
+
+          <article class="p10-proc-ibox">
+            <div class="p10-proc-ibox-top">
+              <div class="p10-proc-sq p10-proc-sq--navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 17l6-6 4 4 7-7" />
+                  <path d="M14 8h6v6" />
+                  <path d="M3 12h4M3 8h7" />
+                </svg>
+              </div>
+              <div class="p10-proc-line"></div>
+            </div>
+            <h3>02 &middot; BBA + DIGITAL MARKETING</h3>
+            <p>
+              Builds hands-on expertise in performance campaigns, brand strategy, SEO analytics, social media scaling, and conversion growth marketing.
+            </p>
+          </article>
+        </div>
+
+        <footer class="p10-proc-foot">
+          <span>Sarojini Group Of Institutions &middot; School of Management</span>
+          <span class="p10-proc-pg">10</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 11: BBA TRACKS & SPECIALIZATIONS (Matching Crimson & Navy Editorial Grid) ==================== -->
+    <section class="a4-page page-bba-right p11-proc-page" id="page-11" data-page="11" data-title="BBA Aviation">
+      <div class="p11-proc-sheet">
+        <div class="p11-proc-head">
+          <span class="p10-proc-kicker">INDUSTRY ADD-ONS</span>
+          <h2 class="p10-proc-title">BBA TRACKS</h2>
+          <p class="p11-proc-intro">
+            Every BBA semester integrates corporate finance, marketing, and HR case studies with hands-on specialization tracks across data analytics, digital commerce, global logistics, and aviation operations.
+          </p>
+        </div>
+
+        <!-- Matching Top 2 Icon Track Blocks (03 Data Analysis & 04 E-Commerce) -->
+        <div class="p10-proc-icon-pair p11-proc-top-pair">
+          <article class="p10-proc-ibox">
+            <div class="p10-proc-ibox-top">
+              <div class="p10-proc-sq p10-proc-sq--red" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 3v18h18" />
+                  <path d="M7 16v-4M12 16V8M17 16v-6" />
+                </svg>
+              </div>
+              <div class="p10-proc-line"></div>
+            </div>
+            <h3>03 &middot; BBA + DATA ANALYSIS</h3>
+            <p>
+              Trains students in business intelligence dashboards, statistical modeling, Python reporting workflows, and enterprise data analytics.
+            </p>
+          </article>
+
+          <article class="p10-proc-ibox">
+            <div class="p10-proc-ibox-top">
+              <div class="p10-proc-sq p10-proc-sq--navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+              </div>
+              <div class="p10-proc-line"></div>
+            </div>
+            <h3>04 &middot; BBA + E-COMMERCE</h3>
+            <p>
+              Focuses on digital marketplace operations, order fulfillment pipelines, omnichannel retail scaling, merchandising, and conversion growth.
+            </p>
+          </article>
+        </div>
+
+        <!-- Thick Crimson Divider Bar -->
+        <div class="p11-proc-redbar" aria-hidden="true"></div>
+
+        <!-- Lower Section Row 1: Crimson Quote + 05 BBA + LOGISTICS & Internships -->
+        <div class="p11-proc-split-row">
+          <div class="p11-proc-split-quote p11-proc-split-quote--red">
+            &ldquo;Global Supply Chains, Freight Hubs &amp; Corporate Placements.&rdquo;
+          </div>
+          <div class="p11-proc-split-right">
+            <p class="p11-proc-split-lead">
+              Practical port logistics, airline cargo hub training, and structured multinational placement coaching built directly into the BBA curriculum.
+            </p>
+            <div class="p11-proc-subpair">
+              <article class="p11-proc-subcard">
+                <span class="p11-proc-num">05</span>
+                <h4>BBA + LOGISTICS</h4>
+                <p>Ocean port freight, airline cargo terminals, warehousing automation, customs compliance, and global supply chains.</p>
+              </article>
+              <article class="p11-proc-subcard">
+                <span class="p11-proc-num">06</span>
+                <h4>Internships &amp; Placements</h4>
+                <p>Airport, logistics, and corporate internships backed by structured placement support across leading global recruiters.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lower Section Row 2: Navy Quote + Degree Snapshot A & B -->
+        <div class="p11-proc-split-row">
+          <div class="p11-proc-split-quote p11-proc-split-quote--navy">
+            &ldquo;3-Year Affiliated Degree With +2 / PUC Entry.&rdquo;
+          </div>
+          <div class="p11-proc-split-right">
+            <p class="p11-proc-split-lead">
+              Recognized undergraduate business education pairing classroom rigor with executive presentation skills and industry certification tracks.
+            </p>
+            <div class="p11-proc-subpair">
+              <article class="p11-proc-subcard">
+                <span class="p11-proc-num">A</span>
+                <h4>3 Years (6 Semesters)</h4>
+                <p>Affiliated to Bangalore University and recognized by the Government of Karnataka with semester-wise labs &amp; projects.</p>
+              </article>
+              <article class="p11-proc-subcard">
+                <span class="p11-proc-num">B</span>
+                <h4>+2 / PUC Any Stream</h4>
+                <p>Open to eligible Commerce, Science, or Arts graduates seeking high-growth management and global corporate careers.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <footer class="p10-proc-foot">
+          <span>Bangalore Univ. Affiliated &middot; Govt. of Karnataka Recognized</span>
+          <span class="p10-proc-pg">11</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 12: BCA SPREAD LEFT (Clean Editorial White + Full-Width B&W Photo + Overview) ==================== -->
+    <section class="a4-page page-bca-left" id="page-12" data-page="12" data-title="BCA">
+      <!-- Top White Header Band with Brand Lockup & Crimson Accent Rule -->
+      <div class="bca-l-head-wrap">
+        <div class="bca-l-top">
+          <div class="bca-l-brand">
+            <img src="assets/logo-emblem.png" alt="Sarojini Emblem" class="bca-l-logo" />
+            <div class="bca-l-brand-text">
+              <strong>SAROJINI</strong>
+              <span>Group Of Institutions</span>
+            </div>
+          </div>
+        </div>
+        <div class="bca-l-accent-bar" aria-hidden="true"></div>
+      </div>
+
+      <!-- Full-Width Horizontal B&W Computer Lab Photograph -->
+      <div class="bca-l-photo-frame">
+        <img src="assets/bca-lab-students-hq.jpg" alt="Sarojini BCA Computer Science &amp; Software Engineering Lab" class="bca-l-bg-photo" />
+      </div>
+
+      <!-- Lower Clean White Editorial Overview + Program Metadata -->
+      <div class="bca-l-editorial-body">
+        <h2 class="bca-l-ed-heading">BCA DEGREE APPLICATIONS</h2>
+        <p class="bca-l-ed-para">
+          The Bachelor of Computer Applications (BCA) at Sarojini Group of Institutions is a 3-year undergraduate degree empowering future software engineers, AI architects, cloud builders, and cybersecurity leaders with mastery across programming, full-stack web systems, and enterprise IT.
+        </p>
+        <p class="bca-l-ed-para">
+          Recognized by the Government of Karnataka and affiliated to Bangalore University, the curriculum pairs core computer science foundations with seven specialized industry add-ons, dedicated weekly programming labs, real-world capstones, and technical faculty mentoring.
+        </p>
+
+        <div class="bca-l-snapshot-strip">
+          <div class="bca-l-snap-item">
+            <span>Duration</span>
+            <strong>3 Years (6 Semesters)</strong>
+          </div>
+          <div class="bca-l-snap-item">
+            <span>Eligibility</span>
+            <strong>+2 / PUC Pass</strong>
+          </div>
+          <div class="bca-l-snap-item">
+            <span>Affiliation</span>
+            <strong>Bangalore University</strong>
+          </div>
+          <div class="bca-l-snap-item">
+            <span>Recognition</span>
+            <strong>Govt. of Karnataka</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Centered Minimal Rule & Page Number -->
+      <div class="bca-center-foot">
+        <span class="bca-foot-rule" aria-hidden="true"></span>
+        <span>12</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 13: BCA SPREAD RIGHT (Editorial Header + Crimson-Ring Circle Grid for All 7 Courses) ==================== -->
+    <section class="a4-page page-bca-right" id="page-13" data-page="13" data-title="BCA Tech Lab">
+      <!-- Top Title & Right Bangalore Univ. Badge -->
+      <header class="bca-r-header">
+        <div class="bca-r-head-left">
+          <h2>FUTURE</h2>
+          <div class="bca-r-sub"><i class="bca-r-sub-sq" aria-hidden="true"></i>In Computer Applications</div>
+        </div>
+        <div class="bca-l-kicker">
+          <img src="assets/accred-bu.png" alt="Bangalore University" class="bca-l-bu-logo" />
+          <span>Bangalore Univ. Affiliated</span>
+        </div>
+      </header>
+
+      <!-- Upper Editorial Subhead & Overview Copy -->
+      <div class="bca-r-intro-block">
+        <h3>INDUSTRY-INTEGRATED SPECIALIZATIONS &amp; CODING LABS</h3>
+        <p>
+          Designed to bridge classroom theory with real enterprise engineering, each semester embeds practical software laboratories, cloud deployment sandboxes, security auditing workshops, and structured interview preparation alongside leading technology partners.
+        </p>
+        <p>
+          Students graduate with hands-on capstone portfolios across artificial intelligence, analytics, ethical hacking, cyber security, digital growth, cloud architecture, and Python backend systems.
+        </p>
+
+        <div class="bca-r-section-divider">
+          <span class="bca-r-div-rule" aria-hidden="true"></span>
+          <div class="bca-r-div-label">SEVEN SPECIALIZED BCA ADD-ON TRACKS</div>
+        </div>
+      </div>
+
+      <!-- All 7 Courses Arranged Horizontally Down Page 13 -->
+      <div class="bca-r-track-list">
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">01</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + ARTIFICIAL INTELLIGENCE</h4>
+            <p>
+              Trains students in neural networks, deep learning models, computer vision, and intelligent AI automation workflows.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">02</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + DATA ANALYTICS</h4>
+            <p>
+              Builds mastery in statistical modeling, BI dashboards, Python data pipelines, and enterprise analytics insights.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">03</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + ETHICAL HACKING</h4>
+            <p>
+              Covers vulnerability assessment, penetration testing labs, network defense diagnostics, and security auditing.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">04</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + CYBER SECURITY</h4>
+            <p>
+              Focuses on enterprise network defense, cryptography, SOC threat monitoring, and resilient cloud security systems.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">05</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + DIGITAL MARKETING</h4>
+            <p>
+              Develops hands-on expertise in SEO analytics, performance ad campaigns, brand growth, and digital commerce funnels.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item">
+          <div class="bca-r-ring">06</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + CLOUD COMPUTING</h4>
+            <p>
+              Teaches scalable cloud infrastructure, virtualization, container orchestration, and enterprise DevOps pipelines.
+            </p>
+          </div>
+        </article>
+
+        <article class="bca-r-circle-item bca-r-item-last">
+          <div class="bca-r-ring">07</div>
+          <div class="bca-r-track-copy">
+            <h4>BCA + PYTHON</h4>
+            <p>
+              Builds practical mastery in backend application development, REST APIs, task automation, and AI scripting frameworks.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Centered Minimal Rule & Page Number -->
+      <div class="bca-center-foot">
+        <span class="bca-foot-rule" aria-hidden="true"></span>
+        <span>13</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 14: COMMERCE SPREAD LEFT (B.COM OVERVIEW & TRACKS 01–03) ==================== -->
+    <section class="a4-page page-bcom-spread page-bcom-left" id="page-14" data-page="14" data-title="Commerce (B.Com)">
+      <!-- Minimal Editorial Top Rule Bar -->
+      <header class="bcom-s-topbar bcom-s-topbar-left">
+        <div class="bcom-s-top-meta">
+          <span class="bcom-s-pgnum">14</span>
+          <span class="bcom-s-header-label">SAROJINI · SCHOOL OF COMMERCE</span>
+        </div>
+        <div class="bcom-s-top-rule" aria-hidden="true"></div>
+      </header>
+
+      <!-- Soft Slate Editorial Banner Band -->
+      <div class="bcom-s-hero-slate">
+        <h2>B.COM PROGRAM</h2>
+        <div class="bcom-s-hero-rule" aria-hidden="true"></div>
+        <p>
+          The Bachelor of Commerce (B.Com) at Sarojini Group of Institutions is a 3-year Bangalore University–affiliated degree recognized by the Govt. of Karnataka, preparing career-ready leaders in corporate finance, global accounting, taxation, logistics, and digital commerce.
+        </p>
+      </div>
+
+      <!-- Dotted Track Callouts (01–03) -->
+      <div class="bcom-s-top-notes bcom-s-top-notes-left">
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + LSM</strong></div>
+          <p>Logistics &amp; supply chain operations across global ports, cargo, and enterprise warehousing.</p>
+        </div>
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + ACCA</strong></div>
+          <p>Global chartered accountancy pathway aligned with IFRS standards and multinational audit.</p>
+        </div>
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + CMA</strong></div>
+          <p>Certified management accounting for strategic financial analysis, budgeting, and cost control.</p>
+        </div>
+      </div>
+
+      <!-- Continuous Chevron Timeline Bar (01–03) -->
+      <div class="bcom-s-chevron-row bcom-s-chev-left">
+        <div class="bcom-s-chev bcom-s-chev-1 bcom-s-c1"><span>Track 01 · LSM</span></div>
+        <div class="bcom-s-chev bcom-s-chev-mid bcom-s-c2"><span>Track 02 · ACCA</span></div>
+        <div class="bcom-s-chev bcom-s-chev-mid bcom-s-c3"><span>Track 03 · CMA</span></div>
+      </div>
+
+      <!-- Lower 3-Column Curriculum + Stacked B&W Photos -->
+      <div class="bcom-s-lower-grid bcom-s-lower-left">
+        <article class="bcom-s-col">
+          <div class="bcom-s-stem-meta">// Track 01 · 3 Years (+2 / PUC)</div>
+          <h3>Accounting &amp; Supply Chain</h3>
+          <p class="bcom-s-desc">
+            Builds rock-solid foundations in corporate accounting, business law, direct and indirect taxation, and commercial auditing alongside practical port freight, customs compliance, and multimodal logistics management.
+          </p>
+          <h4>Core Foundations:</h4>
+          <ol class="bcom-s-list">
+            <li>Duration: 3 Years (6 Semesters)</li>
+            <li>Eligibility: +2 / PUC Pass</li>
+            <li>Financial &amp; Corporate Accounting</li>
+            <li>GST, Direct Tax &amp; Business Law</li>
+            <li>Port Freight &amp; Multimodal Supply Chains</li>
+            <li>Inventory, Warehousing &amp; ERP Ops</li>
+            <li>Statutory &amp; Internal Auditing</li>
+          </ol>
+        </article>
+
+        <article class="bcom-s-col">
+          <div class="bcom-s-stem-meta">// Tracks 02–03 · Global Finance</div>
+          <h3>ACCA &amp; CMA Certifications</h3>
+          <p class="bcom-s-desc">
+            Integrates internationally recognized finance credentials directly into the 3-year degree so graduates command IFRS reporting mastery, financial risk management, corporate treasury leadership, and Big-4 audit readiness.
+          </p>
+          <h4>Focus Modules:</h4>
+          <ol class="bcom-s-list">
+            <li>IFRS International Financial Reporting</li>
+            <li>Strategic Financial &amp; Risk Management</li>
+            <li>Cost Accounting &amp; Performance Analytics</li>
+            <li>Corporate Governance &amp; Ethics</li>
+            <li>Budgeting, Forecasting &amp; Valuation</li>
+            <li>Capital Markets &amp; Treasury Ops</li>
+            <li>Global ACCA Paper Exemptions</li>
+          </ol>
+        </article>
+
+        <div class="bcom-s-photo-stack">
+          <div class="bcom-s-bw-card">
+            <img src="assets/bba-editorial-seminar.jpg" alt="Sarojini B.Com Faculty Mentorship and Financial Review" />
+          </div>
+          <div class="bcom-s-bw-card">
+            <img src="assets/eng-band-bw-dev.jpg" alt="Sarojini Commerce Seminar Hall and Quantitative Analytics Session" />
+          </div>
+        </div>
+      </div>
+
+      <div class="bcom-s-foot bcom-s-foot-left">
+        <span>Bangalore Univ. Affiliated · Govt. of Karnataka Recognized</span>
+        <span>14</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 15: COMMERCE SPREAD RIGHT (B.COM SPECIALIZATIONS 04–06 & OUTCOMES) ==================== -->
+    <section class="a4-page page-bcom-spread page-bcom-right" id="page-15" data-page="15" data-title="B.Com Tracks">
+      <!-- Minimal Editorial Top Rule Bar -->
+      <header class="bcom-s-topbar bcom-s-topbar-right">
+        <div class="bcom-s-top-rule" aria-hidden="true"></div>
+        <div class="bcom-s-top-meta">
+          <span class="bcom-s-header-label">B.COM SPECIALIZATIONS · ADD-ONS</span>
+          <span class="bcom-s-pgnum">15</span>
+        </div>
+      </header>
+
+      <!-- Upper Wide Grayscale Workstation Photo -->
+      <div class="bcom-s-hero-photo">
+        <img src="assets/bca-top-hands-bw.jpg" alt="Commerce Analytics, Corporate Finance and Digital Accounting" />
+      </div>
+
+      <!-- Dotted Track Callouts (04–06) -->
+      <div class="bcom-s-top-notes bcom-s-top-notes-right">
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + Digital Mktg</strong></div>
+          <p>Performance campaigns, SEO intelligence, social brand growth, and analytics.</p>
+        </div>
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + Digital Transf.</strong></div>
+          <p>Enterprise ERP adoption, cloud finance workflows, BI reporting, and automation.</p>
+        </div>
+        <div class="bcom-s-note-col">
+          <div class="bcom-s-note-head"><span class="bcom-s-dot" aria-hidden="true"></span><strong>B.Com + E-Commerce</strong></div>
+          <p>Omnichannel online retail scaling, payment gateways, fulfillment, and store ops.</p>
+        </div>
+      </div>
+
+      <!-- Continuous Chevron Timeline Bar (04–06) -->
+      <div class="bcom-s-chevron-row bcom-s-chev-right">
+        <div class="bcom-s-chev bcom-s-chev-mid bcom-s-c1"><span>Track 04 · Marketing</span></div>
+        <div class="bcom-s-chev bcom-s-chev-mid bcom-s-c2"><span>Track 05 · Digital Ops</span></div>
+        <div class="bcom-s-chev bcom-s-chev-end bcom-s-c3"><span>Track 06 · E-Commerce</span></div>
+      </div>
+
+      <!-- Lower 3-Column Modules + Tall B&W Photo + Placement Outcomes -->
+      <div class="bcom-s-lower-grid bcom-s-lower-right">
+        <article class="bcom-s-col">
+          <div class="bcom-s-stem-meta">// Tracks 04–05 · Growth &amp; Tech</div>
+          <h3>Digital Marketing &amp; Transformation</h3>
+          <p class="bcom-s-desc">
+            Equips commerce graduates to lead revenue growth and enterprise modernization—combining SEO analytics and paid acquisition with cloud ERP workflows, automated billing, and executive BI dashboards.
+          </p>
+          <h4>Practical Labs:</h4>
+          <ol class="bcom-s-list">
+            <li>SEO, SEM &amp; Performance Campaigns</li>
+            <li>Customer Funnel &amp; CRM Analytics</li>
+            <li>Cloud ERP &amp; Tally / GST Automation</li>
+            <li>Financial BI Dashboards &amp; Modeling</li>
+            <li>Digital Brand &amp; Content Commerce</li>
+            <li>Enterprise Workflow Digitization</li>
+            <li>Live Industry Case Projects</li>
+          </ol>
+        </article>
+
+        <div class="bcom-s-tall-photo">
+          <img src="assets/bca-lab-collab-bw.jpg" alt="Sarojini Commerce and Analytics Computer Lab Session" />
+        </div>
+
+        <article class="bcom-s-col">
+          <div class="bcom-s-stem-meta">// Track 06 &amp; Careers · Placement Cell</div>
+          <h3>E-Commerce &amp; Corporate Careers</h3>
+          <p class="bcom-s-desc">
+            Trains students in marketplace catalog scaling, fulfillment operations, omnichannel unit economics, and conversion analytics—backed by corporate internships and dedicated campus placement support across top global banks, Big-4 firms, and FinTech recruiters.
+          </p>
+          <h4>Career Pathways:</h4>
+          <ol class="bcom-s-list">
+            <li>Marketplace &amp; Retail Operations</li>
+            <li>Digital Payments &amp; FinTech Compliance</li>
+            <li>Corporate Finance &amp; Tax Advisory</li>
+            <li>Audit, Banking &amp; Investment Ops</li>
+            <li>Supply Chain &amp; Procurement Analyst</li>
+            <li>Structured Campus Placement Drives</li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="bcom-s-foot bcom-s-foot-right">
+        <span>Sarojini School of Commerce · Bengaluru</span>
+        <span>15</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 16: MANAGEMENT (MBA PROGRAMS) ==================== -->
+    <section class="a4-page page-puc page-mba" id="page-16" data-page="16" data-title="Management (MBA)">
+      <div class="puc-top-header">
+        <div class="brand-lockup">
+          <div class="logo-col">
+            <img src="assets/logo-emblem.png" alt="Sarojini Logo" class="brand-logo" />
+            <span class="est-year">Est.2004</span>
+          </div>
+          <div class="brand-title-col">
+            <div class="brand-serif">SAROJINI</div>
+            <div class="brand-sub">Group Of Institutions</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MBA Hero Banner -->
+      <div class="puc-hero-wrap">
+        <div class="puc-banner-pill">
+          <span class="diamond">◆</span>
+          <h2>MANAGEMENT<br />(MBA PROGRAMS)</h2>
+          <span class="diamond">◆</span>
+        </div>
+
+        <div class="puc-split-stage">
+          <div class="puc-red-intro">
+            <p>
+              Our 2-year postgraduate Management (MBA &amp; MHA) programs build visionary corporate and healthcare leaders through dual specializations, executive mentoring, global study exposure, and integrated IBM analytics certifications.
+            </p>
+          </div>
+          <div class="puc-right-visual">
+            <img src="assets/bba-editorial-seminar.jpg" alt="Sarojini MBA Executive Management Seminar" />
+            <div class="puc-duration-pill">
+              <span class="red-key">Duration:</span> <strong>2 Years</strong>
+            </div>
+          </div>
+        </div>
+        <div class="puc-slate-strip"></div>
+      </div>
+
+      <!-- MBA Programs Grid -->
+      <div class="puc-streams-grid mba-programs-grid">
+        <article class="puc-stream-card">
+          <h3>Master of Business Administration (MBA - Dual Specialization)</h3>
+          <p>
+            Flagship postgraduate business degree allowing students to combine two core specializations across <span class="hl-red">Finance, Marketing, HR &amp; Operations</span> for versatile executive leadership careers.
+          </p>
+        </article>
+
+        <article class="puc-stream-card">
+          <h3>MBA in Healthcare &amp; Hospital Administration (MHA)</h3>
+          <p>
+            Designed for healthcare leadership across <span class="hl-red">hospital operations, clinical quality assurance, patient care systems</span>, medical logistics, and multi-specialty hospital networks.
+          </p>
+        </article>
+
+        <article class="puc-stream-card">
+          <h3>MBA - Finance</h3>
+          <div class="mba-addon-badge">+ IBM Certification in Predictive Analytics &amp; Data Science</div>
+          <p>
+            Merges corporate finance, financial modeling, and risk management with hands-on <span class="hl-red">IBM Certification in Predictive Analytics &amp; Data Science</span> for FinTech and consulting roles.
+          </p>
+        </article>
+
+        <article class="puc-stream-card">
+          <div class="mba-flagship-tag">Flagship Programme</div>
+          <h3>MBA - International Business &amp; Analytics</h3>
+          <div class="mba-addon-badge">+ IBM Business Intelligence &amp; AI + International Study Tour</div>
+          <p>
+            Global management track combining international trade, enterprise strategy, <span class="hl-red">IBM Business Intelligence &amp; AI</span> credentials, and an immersive <span class="hl-red">International Study Tour</span>.
+          </p>
+        </article>
+      </div>
+
+      <!-- MBA Features Box -->
+      <div class="puc-features-wrap mba-features-wrap">
+        <div class="puc-features-ribbon">FEATURES</div>
+        <div class="puc-features-panel">
+          <ul class="puc-feature-list">
+            <li><span class="arrow-dot">➔</span>Dual Specialization Across Core Management</li>
+            <li><span class="arrow-dot">➔</span>IBM Certification in Predictive Analytics &amp; Data Science</li>
+            <li><span class="arrow-dot">➔</span>IBM Business Intelligence &amp; AI Integration</li>
+            <li><span class="arrow-dot">➔</span>International Study Tour (Flagship Programme)</li>
+            <li><span class="arrow-dot">➔</span>Healthcare &amp; Multi-Specialty Hospital Rotations (MHA)</li>
+            <li><span class="arrow-dot">➔</span>Executive Faculty &amp; Corporate Mentorship</li>
+            <li><span class="arrow-dot">➔</span>Corporate &amp; Global Recruitment Support</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="page-foot-tag">
+        <span>Sarojini School of Management · MBA Programs</span>
+        <span>16</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 17: HOSTEL & CANTEEN ==================== -->
+    <section class="a4-page page-facilities" id="page-17" data-page="17" data-title="Hostel & Canteen">
+      <!-- Top Half: Hostel -->
+      <div class="facility-half hostel-half">
+        <img src="assets/hostel-bunk.png" alt="Hostel Dormitory Beds" class="hostel-side-photo" aria-hidden="true" />
+        <div class="facility-top-header">
+          <div class="brand-lockup">
+            <div class="logo-col">
+              <img src="assets/logo-emblem.png" alt="Sarojini Logo" class="brand-logo" />
+              <span class="est-year">Est.2004</span>
+            </div>
+            <div class="brand-title-col">
+              <div class="brand-serif">SAROJINI</div>
+              <div class="brand-sub">Group Of Institutions</div>
+            </div>
+          </div>
+          <div class="facility-pill-title">HOSTEL</div>
+        </div>
+
+        <div class="facility-slate-card">
+          <p>
+            The hostels at Sarojini Group of Institutions provide <span class="hl-red">comfortable</span>, <span class="hl-red">hygienic</span> accommodations with nutritious meals, <span class="hl-red">24/7</span> security, and recreational facilities. A quiet, disciplined atmosphere supports academics, and the hostels are conveniently located near academic blocks.
+          </p>
+        </div>
+
+        <div class="room-type-label">ROOM TYPE</div>
+        <div class="room-type-pills">
+          <div class="room-pill">2 SHARES</div>
+          <div class="room-pill">4 SHARES</div>
+          <div class="room-pill">6 SHARES</div>
+        </div>
+      </div>
+
+      <!-- Divider Bar + Canteen Pill -->
+      <div class="facility-divider">
+        <div class="facility-pill-title center-pill">CANTEEN</div>
+      </div>
+
+      <!-- Bottom Half: Canteen -->
+      <div class="facility-half canteen-half">
+        <div class="facility-slate-card full-w">
+          <p>
+            The canteen at Sarojini Group of Institutions offers a clean and welcoming environment, providing students with a variety of healthy and tasty food options. With a focus on hygiene and quality, the canteen serves freshly prepared meals and snacks at affordable prices. It is a convenient space for students to relax and recharge during breaks, featuring comfortable seating and a friendly atmosphere.
+          </p>
+        </div>
+
+        <ul class="canteen-bullets">
+          <li><strong>Hygienic &amp; Affordable:</strong> Clean, healthy food at reasonable prices.</li>
+          <li><strong>Diverse Menu:</strong> Variety of veg and non-veg options.</li>
+          <li><strong>Comfortable &amp; Convenient:</strong> Spacious seating, open during college hours.</li>
+          <li><strong>Nutritious &amp; Friendly:</strong> Balanced meals served by courteous staff.</li>
+          <li><strong>North Indian, South Indian &amp; Bengali</strong> foods are available.</li>
+        </ul>
+      </div>
+
+      <div class="page-foot-tag on-dark">
+        <span>Campus Facilities · Hostel &amp; Canteen</span>
+        <span>17</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 18: PLACEMENT PARTNERS (LEFT PAGE OF SPREAD) ==================== -->
+    <section class="a4-page page-partners-spread page-partners-left" id="page-18" data-page="18" data-title="Placement Partners">
+      <!-- Upper Crimson Rounded Box + Healthcare Partner Grid -->
+      <div class="pp18-top-box">
+        <div class="pp18-crimson-tab">
+          <h2>Our<br />Placement<br />Partners</h2>
+          <p>
+            We partner with leading hospital chains and global enterprises to ensure our students launch high-growth careers across healthcare, technology, and finance.
+          </p>
+        </div>
+
+        <div class="pp18-hc-panel">
+          <div class="pp18-panel-cap">Healthcare &amp; Clinical Recruiters</div>
+          <div class="pp18-logo-stage pp18-hc-stage">
+            <img src="assets/partners-healthcare.png" alt="Healthcare Placement Partners: Manipal Hospitals, Cytecare Hospitals, Sparsh Hospital, Apollo Hospitals, Regal Hospital, TriLife Hospital" />
+            <div class="pp18-grid-overlay pp18-grid-3x2" aria-hidden="true">
+              <span></span><span></span><span></span>
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Middle "Trusted By" Corporate Header Row -->
+      <div class="pp18-section-bar">
+        <div class="pp18-outline-pill">Corporate Recruiters</div>
+        <div class="pp18-section-line" aria-hidden="true"></div>
+      </div>
+
+      <!-- Lower Corporate Partners Grid -->
+      <div class="pp18-corp-box">
+        <div class="pp18-logo-stage pp18-corp-stage">
+          <img src="assets/partners-corporate.png" alt="Corporate Placement Partners: Amazon, Axis Bank, Coca-Cola, Bandhan Bank, eBay, Google, Flipkart, AirAsia, Reliance, HDFC Bank, Philips, Intel, IBM, Samsung, Airtel, Microsoft, Apple, Tata, Adani, HP, Honda, Infosys, Dell, Bata, ICICI Bank" />
+          <div class="pp18-grid-overlay pp18-grid-5x5" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <p class="pp18-many-more">And Many More Global &amp; National Recruiters...</p>
+      </div>
+
+      <!-- Bottom-Right Crimson Page Badge -->
+      <div class="pp-page-badge">18</div>
+    </section>
+
+    <!-- ==================== PAGE 19: SPECIAL FEATURES & ACCREDITATIONS (RIGHT PAGE OF SPREAD) ==================== -->
+    <section class="a4-page page-partners-spread page-features-right" id="page-19" data-page="19" data-title="Special Features">
+      <!-- Top Certifications & Accreditations Header -->
+      <header class="sf19-top-header">
+        <div class="sf19-cert-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="3" width="16" height="17" rx="2" />
+            <path d="M8 7h8M8 10.5h4" />
+            <circle cx="12" cy="15.5" r="2.5" />
+            <path d="M10.5 17.5V22l1.5-1 1.5 1v-4.5" />
+          </svg>
+        </div>
+        <div class="sf19-top-copy">
+          <h2>Approvals &amp;<br />Accreditations</h2>
+          <p>
+            Sarojini Group of Institutions is recognized by the Government of Karnataka and affiliated to RGUHS and Bangalore University, holding statutory approvals from INC, KNC, AICTE, PCI New Delhi, NCTE, and the Paramedical Board, Bengaluru.
+          </p>
+          <div class="sf19-accred-strip">
+            <img src="assets/accred-karnataka.png" alt="Govt. of Karnataka" />
+            <img src="assets/accred-rguhs.png" alt="RGUHS" />
+            <img src="assets/accred-bu.png" alt="Bangalore University" />
+            <img src="assets/accred-inc.png" alt="Indian Nursing Council" />
+            <img src="assets/accred-aicte.png" alt="AICTE" />
+            <img src="assets/accred-pci.png" alt="PCI New Delhi" />
+          </div>
+        </div>
+      </header>
+
+      <!-- Rounded Deep Crimson Special Features Card -->
+      <div class="sf19-crimson-card">
+        <div class="sf19-white-pill">Special Features</div>
+
+        <div class="sf19-list">
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>High Quality Teaching</h3>
+              <p>Senior faculty mentorship blending strong conceptual clarity with practical clinical and industry training.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Well-Equipped Laboratories</h3>
+              <p>Dedicated Nursing simulation wards, Pharmacy formulation suites, Engineering workshops, and AI computing labs.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Sports &amp; Arts Clubs</h3>
+              <p>Active inter-collegiate athletics, cultural festivals, and student clubs supporting holistic personal growth.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>State of the art Library</h3>
+              <p>Extensive academic textbooks, peer-reviewed medical journals, and high-speed digital research databases.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Spacious Class Rooms</h3>
+              <p>Airy, ergonomically designed lecture halls outfitted with modern audio-visual digital teaching aids.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Transportation Facility</h3>
+              <p>Safe, punctual campus bus network connecting residential neighborhoods across Bengaluru to the college.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>World Class Infrastructure</h3>
+              <p>Purpose-built academic wings, modern clinical simulation labs, auditoriums, and Wi-Fi campus spaces.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Excellent Placement Records</h3>
+              <p>Structured campus placement drives connecting graduates with premier hospitals and Fortune 500 corporations.</p>
+            </div>
+          </article>
+
+          <article class="sf19-row">
+            <div class="sf19-rosette" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="9.5" r="5.5" />
+                <circle cx="12" cy="9.5" r="2.4" />
+                <path d="M9.5 14.5 8 21l4-1.8L16 21l-1.5-6.5" />
+              </svg>
+            </div>
+            <div>
+              <h3>Hygienic &amp; Healthy canteen</h3>
+              <p>Freshly prepared, nutritious North Indian, South Indian, and Bengali meals in a welcoming dining hall.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Overlapping Bottom Seal Medallions -->
+        <div class="sf19-medallions" aria-hidden="true">
+          <div class="sf19-medallion">
+            <img src="assets/accred-karnataka.png" alt="Karnataka Recognition" />
+          </div>
+          <div class="sf19-medallion sf19-medallion-center">
+            <span class="sf19-med-big">22+</span>
+            <span class="sf19-med-sub">YEARS</span>
+          </div>
+          <div class="sf19-medallion">
+            <img src="assets/accred-bu.png" alt="Bangalore University" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Right Crimson Page Badge -->
+      <div class="pp-page-badge">19</div>
+    </section>
+
+    <!-- ==================== PAGE 20: ILLUSTRATED CAMPUS LOCATION MAP ==================== -->
+    <section class="a4-page page-location" id="page-20" data-page="20" data-title="Location">
+      <!-- Illustrated Vector Route Map (Styled Poster Map matching Bengaluru Road Network) -->
+      <svg class="loc-map-svg" viewBox="0 0 794 1123" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated road map to Sarojini Group of Institutions off Hennur Bagalur Main Road, Bengaluru">
+        <!-- Terracotta Crimson Base Canvas -->
+        <rect width="794" height="1123" fill="#a82d26" />
+
+        <!-- Deep Forest Green Urban City Blocks Footprint -->
+        <path d="M 0 0 L 385 0 L 330 278 L 575 432 L 502 680 L 492 1123 L 0 1123 Z" fill="#1c443d" />
+
+        <!-- Highlighted Green Blocks / Campus Precincts -->
+        <polygon points="104,48 164,48 160,104 100,104" fill="#275c52" />
+        <polygon points="274,475 344,492 365,554 298,582 262,535" fill="#275c52" />
+        <polygon points="106,812 146,812 146,838 106,838" fill="#275c52" />
+
+        <!-- Main Hennur Bagalur Main Rd (North–South Arterial) -->
+        <path d="M 102 0 L 76 1123" stroke="#a82d26" stroke-width="18" fill="none" stroke-linecap="square" />
+
+        <!-- Upper East–West Grid & Pragathi College Rd -->
+        <path d="M 0 120 L 372 152" stroke="#a82d26" stroke-width="11" fill="none" />
+        <path d="M 0 274 L 348 310" stroke="#a82d26" stroke-width="12" fill="none" />
+        <path d="M 88 416 L 568 470" stroke="#a82d26" stroke-width="16" fill="none" />
+
+        <!-- Vertical Campus & Cross Roads East of Hennur Bagalur Main Rd -->
+        <path d="M 192 22 L 154 640" stroke="#a82d26" stroke-width="11" fill="none" />
+        <path d="M 272 28 L 242 434" stroke="#a82d26" stroke-width="9" fill="none" />
+        <path d="M 392 292 L 320 442" stroke="#a82d26" stroke-width="11" fill="none" />
+
+        <!-- Eastern Residential Grid: 5th Cross Rd, 1st–4th Main Rd -->
+        <path d="M 328 446 L 266 592 L 336 742 L 342 1060" stroke="#a82d26" stroke-width="9" fill="none" stroke-linejoin="round" />
+        <path d="M 294 592 C 362 560 440 572 522 618" stroke="#a82d26" stroke-width="8" fill="none" />
+        <path d="M 310 682 L 494 696" stroke="#a82d26" stroke-width="9" fill="none" />
+        <path d="M 338 776 L 492 786" stroke="#a82d26" stroke-width="9" fill="none" />
+        <path d="M 410 454 L 386 1052" stroke="#a82d26" stroke-width="10" fill="none" />
+        <path d="M 466 462 L 444 1052" stroke="#a82d26" stroke-width="9" fill="none" />
+
+        <!-- Western / Byrathi & Hennur Lanes -->
+        <path d="M 0 606 L 82 612" stroke="#a82d26" stroke-width="9" fill="none" />
+        <path d="M 82 628 L 246 644" stroke="#a82d26" stroke-width="8" fill="none" />
+        <path d="M 0 788 L 196 802" stroke="#a82d26" stroke-width="8" fill="none" />
+        <path d="M 92 848 L 250 856" stroke="#a82d26" stroke-width="7" fill="none" />
+        <path d="M 0 886 L 248 900" stroke="#a82d26" stroke-width="8" fill="none" />
+        <path d="M 152 800 L 146 958" stroke="#a82d26" stroke-width="7" fill="none" />
+
+        <!-- Major Southern Outer Highway Bar (Hennur Outer Link) -->
+        <path d="M 0 982 L 664 1034" stroke="#a82d26" stroke-width="24" fill="none" />
+        <path d="M 556 418 L 406 1123" stroke="#a82d26" stroke-width="22" fill="none" />
+
+        <!-- Street Name Labels Inside Roads -->
+        <text x="-432" y="99" transform="rotate(-88.5)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="17" letter-spacing="0.4">Hennur Bagalur Main Rd</text>
+        <text x="155" y="425" transform="rotate(6.4 155 425)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16" letter-spacing="0.3">Pragathi College Rd</text>
+        <text x="330" y="690" transform="rotate(4 330 690)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13.5">5th Cross Rd</text>
+        <text x="-945" y="416" transform="rotate(-88.5)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">1st Main Rd</text>
+        <text x="-945" y="346" transform="rotate(-88.5)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13">3rd Main</text>
+        <text x="180" y="1008" transform="rotate(4.4 180 1008)" fill="#f8e8d0" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">Kothanur · Hennur Cross Link</text>
+
+        <!-- Neighboring Landmarks from Campus Location Map -->
+        <!-- Byg Brewski -->
+        <circle cx="124" cy="174" r="8.5" fill="#d99b26" stroke="#f8e8d0" stroke-width="2" />
+        <text x="139" y="171" fill="#f5e3c6" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="14">Byg Brewski</text>
+        <text x="139" y="187" fill="rgba(245, 227, 198, 0.88)" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="11.5">Brewing Company</text>
+
+        <!-- Maruthi Meadows (Top East) -->
+        <text x="278" y="96" fill="#f5e3c6" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="13.5">Maruthi Meadows</text>
+
+        <!-- Ebenezer Group of Institutions (Just South of Campus) -->
+        <circle cx="294" cy="466" r="7" fill="#f5e3c6" />
+        <text x="294" y="514" text-anchor="middle" fill="#f5e3c6" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14.5">Ebenezer</text>
+        <text x="294" y="532" text-anchor="middle" fill="rgba(245, 227, 198, 0.9)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="12.5">Institutions</text>
+
+        <!-- Decathlon Hennur Road (South-West Landmark) -->
+        <circle cx="138" cy="870" r="8" fill="#3a86d8" stroke="#f8e8d0" stroke-width="2" />
+        <text x="218" y="866" text-anchor="middle" fill="#f5e3c6" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="15">Decathlon Sports</text>
+        <text x="218" y="884" text-anchor="middle" fill="rgba(245, 227, 198, 0.86)" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" font-size="13">Hennur Road</text>
+
+        <!-- Kothanur Bus Stop Markers on Hennur Bagalur Main Rd -->
+        <circle cx="96" cy="148" r="6" fill="#2c709e" stroke="#f8e8d0" stroke-width="1.8" />
+        <circle cx="80" cy="924" r="6" fill="#2c709e" stroke="#f8e8d0" stroke-width="1.8" />
+      </svg>
+
+      <!-- Torn Parchment Brand Plaque & Green Teardrop Pin on Campus Location -->
+      <div class="loc-campus-marker">
+        <div class="loc-parchment-card">
+          <img src="assets/logo-emblem.png" alt="Sarojini Group Of Institutions Emblem" />
+          <div class="loc-parchment-text">
+            <span>SAROJINI</span>
+            <strong>GROUP OF INSTITUTIONS</strong>
+          </div>
+        </div>
+        <div class="loc-pin-drop" aria-hidden="true">
+          <svg viewBox="0 0 40 52" fill="none">
+            <path d="M20 2C10.06 2 2 10.06 2 20c0 12.6 18 30 18 30s18-17.4 18-30C38 10.06 29.94 2 20 2z" fill="#2c7a69" stroke="#f6e3c5" stroke-width="2.2" />
+            <circle cx="20" cy="20" r="6.5" fill="#173a32" />
+          </svg>
+        </div>
+        <div class="loc-pin-caption">Sarojini Campus<br />Byrathi Extension</div>
+      </div>
+
+      <!-- Top-Right Editorial Location Title, Address & Visiting Hours -->
+      <aside class="loc-right-copy" aria-label="Campus Location and Visiting Details">
+        <h2 class="loc-serif-head">
+          Campus<br />Location
+        </h2>
+
+        <div class="loc-address-block">
+          No. 10, Byrathi Extension,<br />
+          Hennur Bagalur Main Road,<br />
+          Post Kothanur, Bengaluru,<br />
+          Karnataka – 560077
+        </div>
+
+        <div class="loc-timing-block">
+          <div class="loc-serif-sub">
+            Campus<br />Visits
+          </div>
+          <p class="loc-timing-note">Mon – Sat · 9 am – 5 pm</p>
+        </div>
+
+        <div class="loc-quick-contacts">
+          <div>+91 8748970735</div>
+          <div>www.sarojinicollege.edu.in</div>
+        </div>
+      </aside>
+
+      <div class="loc-page-foot">
+        <span>Campus Location Map · Bengaluru</span>
+        <span class="loc-page-badge">20</span>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 21: BACK COVER (Matches Page 1 Cover) ==================== -->
+    <section class="a4-page page-backcover" id="page-21" data-page="21" data-title="Back Cover">
+      <!-- Top Full-Bleed Matching Campus Hero Strip -->
+      <div class="p11-hero">
+        <img src="assets/sarojini-campus-hero.jpg" alt="Sarojini Group Of Institutions Campus" class="p11-hero-img" />
+        <div class="p11-hero-scrim" aria-hidden="true"></div>
+
+        <div class="p11-top-overlay">
+          <div class="p1-brand-pill">
+            <img src="assets/logo-emblem.png" alt="Sarojini Group of Institutions Emblem" class="p1-pill-logo" />
+            <div class="p1-pill-text">
+              <div class="p1-pill-name">SAROJINI</div>
+              <div class="p1-pill-sub">Group Of Institutions</div>
+            </div>
+          </div>
+
+          <div class="p1-badge-21" aria-label="21+ Years in Education">
+            <svg viewBox="0 0 120 124" class="badge-21-svg" role="img" aria-label="21+ Years in Education">
+              <defs>
+                <linearGradient id="goldGrad11" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f7dc7e" />
+                  <stop offset="50%" stop-color="#d4a024" />
+                  <stop offset="100%" stop-color="#9e6f0e" />
+                </linearGradient>
+                <linearGradient id="shieldDark11" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#223f4d" />
+                  <stop offset="100%" stop-color="#142731" />
+                </linearGradient>
+              </defs>
+              <g fill="url(#goldGrad11)">
+                <path d="M35 84 C16 70, 14 42, 26 22 C23 36, 26 58, 40 76 Z" opacity="0.9" />
+                <path d="M85 84 C104 70, 106 42, 94 22 C97 36, 94 58, 80 76 Z" opacity="0.9" />
+                <ellipse cx="22" cy="48" rx="6" ry="2.6" transform="rotate(-25 22 48)" />
+                <ellipse cx="20" cy="58" rx="6" ry="2.6" transform="rotate(-10 20 58)" />
+                <ellipse cx="23" cy="68" rx="6" ry="2.6" transform="rotate(10 23 68)" />
+                <ellipse cx="30" cy="77" rx="6" ry="2.6" transform="rotate(28 30 77)" />
+                <ellipse cx="26" cy="38" rx="5.5" ry="2.3" transform="rotate(-40 26 38)" />
+                <ellipse cx="98" cy="48" rx="6" ry="2.6" transform="rotate(25 98 48)" />
+                <ellipse cx="100" cy="58" rx="6" ry="2.6" transform="rotate(10 100 58)" />
+                <ellipse cx="97" cy="68" rx="6" ry="2.6" transform="rotate(-10 97 68)" />
+                <ellipse cx="90" cy="77" rx="6" ry="2.6" transform="rotate(-28 90 77)" />
+                <ellipse cx="94" cy="38" rx="5.5" ry="2.3" transform="rotate(40 94 38)" />
+                <path d="M36 82 Q60 76 84 82 L88 92 Q60 85 32 92 Z" />
+              </g>
+              <path d="M60 12 L88 22 L88 50 C88 68 74 79 60 84 C46 79 32 68 32 50 L32 22 Z" fill="url(#shieldDark11)" stroke="url(#goldGrad11)" stroke-width="3.2" />
+              <text x="60" y="55" text-anchor="middle" fill="url(#goldGrad11)" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-style="italic" font-size="23">21+</text>
+              <text x="60" y="106" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="12" letter-spacing="0.8">YEARS</text>
+              <text x="60" y="118" text-anchor="middle" fill="rgba(255,255,255,0.94)" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="8.6" letter-spacing="0.3">IN EDUCATION</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overlapping Deep Crimson Contact Callout Card (Left, Mirrored from Page 1) -->
+      <aside class="p11-crimson-callout" aria-label="Contact Directory">
+        <span class="p11-callout-pointer" aria-hidden="true"></span>
+        <h2 class="p11-card-heading">Admissions &amp;<br />Campus Contact</h2>
+        <p class="p11-card-lead">
+          Reach out to our admissions office for course guidance, campus visits, hostel bookings, and application support across all programs.
+        </p>
+
+        <div class="p11-contact-list">
+          <div class="p11-bc-row">
+            <span class="p11-bc-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+            </span>
+            <span>No. 10, Byrathi Extension, Hennur Bagalur Main Road, Post, Kothanur, Bengaluru, Karnataka - 560077</span>
+          </div>
+          <div class="p11-bc-row">
+            <span class="p11-bc-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <a href="https://www.sarojinicollege.edu.in" target="_blank" rel="noopener">www.sarojinicollege.edu.in</a>
+          </div>
+          <div class="p11-bc-row">
+            <span class="p11-bc-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </span>
+            <a href="mailto:admissions@sarojinicollege.edu.in">admissions@sarojinicollege.edu.in</a>
+          </div>
+          <div class="p11-bc-row">
+            <span class="p11-bc-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 7h2v2h-2zm0 4h2v6h-2z"/></svg>
+            </span>
+            <a href="mailto:info@sarojinicollege.edu.in">info@sarojinicollege.edu.in</a>
+          </div>
+          <div class="p11-bc-row">
+            <span class="p11-bc-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.36 2.3.56 3.6.56a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.22 2.21z"/></svg>
+            </span>
+            <a href="tel:+918748970735">+91 8748970735</a>
+          </div>
+        </div>
+
+        <div class="p11-card-foot">
+          Recognized by Govt. of Karnataka · Affiliated to RGUHS &amp; Bangalore University · Approved by INC, KNC, AICTE, PCI, NCTE &amp; Paramedical Board
+        </div>
+      </aside>
+
+      <!-- Right White Editorial Column (Mirrored from Page 1) -->
+      <div class="p11-right-column">
+        <div class="p11-emblem-block">
+          <img src="assets/logo-emblem.png" alt="Sarojini Group Of Institutions Emblem" class="p11-main-emblem" />
+          <div class="p11-emblem-title">SAROJINI</div>
+          <div class="p11-emblem-sub">Group Of Institutions · Est. 2004</div>
+        </div>
+
+        <div class="p11-editorial-copy">
+          <h3 class="p11-editorial-title">
+            Begin<br />
+            Your<br />
+            Future<br />
+            Here
+          </h3>
+          <p class="p11-editorial-sub">
+            Empowering Minds,<br />
+            Shaping Futures
+          </p>
+        </div>
+      </div>
+
+      <!-- Centered Bottom Page Number Matching Page 1 -->
+      <div class="p1-page-num">21</div>
+    </section>
+
+  </main>
+
+  <!-- Interactive Full-Viewport Proper Book View Reader Modal -->
+  <div class="book-reader-overlay no-print" id="bookReaderOverlay" role="dialog" aria-modal="true" aria-label="Interactive Book View Reader" hidden>
+    <div class="br-topbar">
+      <div class="br-brand">
+        <img src="assets/logo-emblem.png" alt="Sarojini Emblem" class="br-logo" />
+        <div class="br-brand-copy">
+          <strong>SAROJINI BROCHURE</strong>
+          <span>Interactive 3D Book Reader</span>
+        </div>
+      </div>
+
+      <div class="br-center-controls">
+        <span class="br-spread-badge" id="brSpreadCounter">Cover (1) / 21</span>
+        <select class="br-spread-select" id="brSpreadSelect" aria-label="Jump to Page or Spread">
+          <option value="0">1 Cover (Front)</option>
+          <option value="1">2–3 About &amp; Contents</option>
+          <option value="2">4–5 Nursing &amp; Clinical</option>
+          <option value="3">6–7 Pharmacy &amp; Paramedical</option>
+          <option value="4">8–9 Engineering &amp; Streams</option>
+          <option value="5">10–11 Management (BBA)</option>
+          <option value="6">12–13 Computer Applications (BCA)</option>
+          <option value="7">14–15 Commerce (B.Com) Spread</option>
+          <option value="8">16–17 MBA &amp; Hostel</option>
+          <option value="9">18–19 Partners &amp; Special Features</option>
+          <option value="10">20 Campus Location Map</option>
+          <option value="11">21 Back Cover &amp; Contact</option>
+        </select>
+      </div>
+
+      <div class="br-right-controls">
+        <div class="br-mode-group" role="group" aria-label="Book Reading Layout">
+          <button type="button" class="br-mode-btn is-active" id="brModeBook" data-br-layout="book" aria-pressed="true" title="Open 2-page facing book spread">2 Pages</button>
+          <button type="button" class="br-mode-btn" id="brModeSingle" data-br-layout="single" aria-pressed="false" title="Turn pages strictly one by one">1 Page</button>
+        </div>
+        <div class="br-zoom-group" role="group" aria-label="Book View Zoom">
+          <button type="button" class="br-icon-btn" id="brZoomOut" title="Zoom Out" aria-label="Zoom Out">−</button>
+          <button type="button" class="br-zoom-label" id="brZoomFit" title="Fit to Screen">Fit</button>
+          <button type="button" class="br-icon-btn" id="brZoomIn" title="Zoom In" aria-label="Zoom In">+</button>
+        </div>
+        <button type="button" class="br-icon-btn" id="brFullscreenBtn" title="Toggle Fullscreen" aria-label="Toggle Fullscreen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" />
+          </svg>
+        </button>
+        <button type="button" class="br-close-btn" id="brCloseBtn" aria-label="Exit Book View">
+          <span>Exit Book View</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="br-stage" id="brStage">
+      <button type="button" class="br-nav-arrow br-nav-prev" id="brPrevBtn" aria-label="Turn Back One Page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <path d="m15 18-6-6 6-6" />
+        </svg>
+      </button>
+
+      <div class="br-book-viewport" id="brBookViewport">
+        <div class="br-book-shell" id="brBookSpread"></div>
+      </div>
+
+      <button type="button" class="br-nav-arrow br-nav-next" id="brNextBtn" aria-label="Turn Next Page">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+          <path d="m9 18 6-6-6-6" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="br-bottombar">
+      <button type="button" class="br-step-btn" id="brFirstBtn">Cover</button>
+      <button type="button" class="br-step-btn" id="brFooterPrevBtn">‹ Prev</button>
+      <div class="br-dots" id="brDots" role="tablist" aria-label="Book Pages"></div>
+      <button type="button" class="br-step-btn" id="brFooterNextBtn">Next ›</button>
+      <button type="button" class="br-step-btn" id="brLastBtn">Back Cover</button>
+      <span class="br-hint">Click or drag page corner to turn · ← / → keys · Esc to exit</span>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261227c"></script>
+</body>
+</html>
